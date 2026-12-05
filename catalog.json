@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "1.2.2",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-05",
   "games": [
     {
       "id": "hearts-of-iron-4",
@@ -158,6 +158,42 @@
           "featured": true,
           "mirrors": [],
           "is_new": false
+        },
+        {
+          "id": "new-dlc2",
+          "name": "2",
+          "description": "",
+          "download_url": "",
+          "featured": false,
+          "is_new": false,
+          "mirrors": []
+        },
+        {
+          "id": "new-dlc3",
+          "name": "3",
+          "description": "",
+          "download_url": "",
+          "featured": false,
+          "is_new": false,
+          "mirrors": []
+        },
+        {
+          "id": "new-dlc4",
+          "name": "4",
+          "description": "",
+          "download_url": "",
+          "featured": false,
+          "is_new": false,
+          "mirrors": []
+        },
+        {
+          "id": "new-dlc5",
+          "name": "5",
+          "description": "",
+          "download_url": "",
+          "featured": false,
+          "is_new": false,
+          "mirrors": []
         }
       ],
       "priority": 2
