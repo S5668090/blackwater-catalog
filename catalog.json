@@ -158,42 +158,6 @@
           "featured": true,
           "mirrors": [],
           "is_new": false
-        },
-        {
-          "id": "new-dlc2",
-          "name": "2",
-          "description": "",
-          "download_url": "",
-          "featured": false,
-          "is_new": false,
-          "mirrors": []
-        },
-        {
-          "id": "new-dlc3",
-          "name": "3",
-          "description": "",
-          "download_url": "",
-          "featured": false,
-          "is_new": false,
-          "mirrors": []
-        },
-        {
-          "id": "new-dlc4",
-          "name": "4",
-          "description": "",
-          "download_url": "",
-          "featured": false,
-          "is_new": false,
-          "mirrors": []
-        },
-        {
-          "id": "new-dlc5",
-          "name": "5",
-          "description": "",
-          "download_url": "",
-          "featured": false,
-          "is_new": false,
-          "mirrors": []
         }
       ],
       "priority": 2
@@ -321,7 +285,7 @@
   ],
   "community": {
     "discord_url": "",
-    "lava_url": "",
+    "donatepay_url": "https://donatepay.ru/don/blackwater174",
     "patreon_url": "https://www.patreon.com/17159157/join",
     "kofi_url": "https://ko-fi.com/blackwater174",
     "usdt_wallets": [
