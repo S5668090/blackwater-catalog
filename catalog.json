@@ -163,6 +163,52 @@
       ]
     },
     {
+      "id": "cities-skylines-2",
+      "name": "Cities: Skylines II",
+      "steam_app_id": 949230,
+      "steam_folder": "Cities Skylines II",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+      "featured": false,
+      "dlcs": [
+        {
+          "id": "Cities2_Data",
+          "name": "DLC Unlocker - All (Все дополнения)",
+          "description": "Анлокер открывает доступ ко всем вышедшим DLC, последние - Park Adventures\nАрхив разбит на 4 части, общий вес всех файлов - 17.5 ГБ",
+          "download_url": "",
+          "download_parts": [
+            "https://upload.am/d/a367b6a0-ba44-4481-9a5e-cdf0f80bb38d",
+            "https://upload.am/d/c62441fd-3baf-4157-a108-b56ccbb88ba1",
+            "https://upload.am/d/8ded0331-d514-4920-a64e-62e8df5edc58",
+            "https://upload.am/d/99e4d25d-3ae9-441b-ad3b-b631af8f5dd8"
+          ],
+          "featured": true,
+          "is_new": false,
+          "mirrors": []
+        }
+      ],
+      "priority": 2
+    },
+    {
+      "id": "cities-skylines",
+      "name": "Cities: Skylines",
+      "steam_app_id": 255710,
+      "steam_folder": "Cities_Skylines",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg",
+      "featured": false,
+      "dlcs": [
+        {
+          "id": "Cities_Skylines",
+          "name": "DLC Unlocker - All (Все дополнения)",
+          "description": "Анлокер открывает доступ ко всем вышедшим и будущим дополнениям, обновлять его после выхода новых DLC не придётся",
+          "download_url": "https://upload.am/d/e76bedb1-b7e6-4496-a4a7-5cedd8874f79",
+          "featured": true,
+          "is_new": false,
+          "mirrors": []
+        }
+      ],
+      "priority": 2
+    },
+    {
       "id": "civilization-6",
       "name": "Sid Meier's Civilization VI",
       "steam_app_id": 289070,
@@ -201,46 +247,6 @@
         }
       ],
       "priority": 2
-    },
-    {
-      "id": "cities-skylines-2",
-      "name": "Cities: Skylines II",
-      "steam_app_id": 949230,
-      "steam_folder": "Cities Skylines II",
-      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
-      "featured": false,
-      "dlcs": [
-        {
-          "id": "mod-all",
-          "name": "DLC Unlocker",
-          "description": "Скоро здесь появятся DLC.",
-          "download_url": "",
-          "featured": true,
-          "mirrors": [],
-          "is_new": false
-        }
-      ],
-      "priority": 2
-    },
-    {
-      "id": "cities-skylines",
-      "name": "Cities: Skylines",
-      "steam_app_id": 255710,
-      "steam_folder": "Cities_Skylines",
-      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg",
-      "featured": false,
-      "dlcs": [
-        {
-          "id": "Cities_Skylines",
-          "name": "DLC Unlocker - All (Все дополнения)",
-          "description": "Анлокер открывает доступ ко всем вышедшим и будущим дополнениям, обновлять его после выхода новых DLC не придётся",
-          "download_url": "https://upload.am/d/e76bedb1-b7e6-4496-a4a7-5cedd8874f79",
-          "featured": true,
-          "is_new": false,
-          "mirrors": []
-        }
-      ],
-      "priority": 3
     },
     {
       "id": "prison-architect",
