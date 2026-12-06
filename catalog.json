@@ -183,11 +183,11 @@
       "priority": 2
     },
     {
-      "id": "cities-skylines-2",
-      "name": "Cities: Skylines II",
-      "steam_app_id": 949230,
-      "steam_folder": "Cities Skylines II",
-      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+      "id": "europa-universalis-4",
+      "name": "Europa Universalis IV",
+      "steam_app_id": 236850,
+      "steam_folder": "Europa Universalis IV",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg",
       "featured": false,
       "dlcs": [
         {
@@ -203,11 +203,11 @@
       "priority": 2
     },
     {
-      "id": "europa-universalis-4",
-      "name": "Europa Universalis IV",
-      "steam_app_id": 236850,
-      "steam_folder": "Europa Universalis IV",
-      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg",
+      "id": "cities-skylines-2",
+      "name": "Cities: Skylines II",
+      "steam_app_id": 949230,
+      "steam_folder": "Cities Skylines II",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
       "featured": false,
       "dlcs": [
         {
