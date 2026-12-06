@@ -143,6 +143,26 @@
       "priority": 1
     },
     {
+      "id": "factorio",
+      "name": "Factorio",
+      "steam_app_id": 427520,
+      "steam_folder": "Factorio",
+      "cover_url": "https://lh3.googleusercontent.com/d/1dW_06vt3Cvw6S-MxNytSswS-szzCZdeO",
+      "featured": false,
+      "priority": 1,
+      "dlcs": [
+        {
+          "id": "Space_Age_2_1_25",
+          "name": "DLC Unlocker - Space Age (2.1.25)",
+          "description": "Анлокер открывает доступ к дополнению Space Age! Работает только с версией 2.1.25",
+          "download_url": "https://upload.am/d/acc77320-d6a0-4c08-94ea-c6896973e490",
+          "featured": true,
+          "is_new": false,
+          "mirrors": []
+        }
+      ]
+    },
+    {
       "id": "civilization-6",
       "name": "Sid Meier's Civilization VI",
       "steam_app_id": 289070,
