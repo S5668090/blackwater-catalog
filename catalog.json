@@ -231,13 +231,13 @@
       "featured": false,
       "dlcs": [
         {
-          "id": "mod-all",
-          "name": "DLC Unlocker",
-          "description": "Скоро здесь появятся DLC.",
-          "download_url": "",
+          "id": "Cities_Skylines",
+          "name": "DLC Unlocker - All (Все дополнения)",
+          "description": "Анлокер открывает доступ ко всем вышедшим и будущим дополнениям, обновлять его после выхода новых DLC не придётся",
+          "download_url": "https://upload.am/d/e76bedb1-b7e6-4496-a4a7-5cedd8874f79",
           "featured": true,
-          "mirrors": [],
-          "is_new": false
+          "is_new": false,
+          "mirrors": []
         }
       ],
       "priority": 3
