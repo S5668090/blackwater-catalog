@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "1.2.2",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "games": [
     {
       "id": "hearts-of-iron-4",
@@ -218,12 +218,12 @@
       "dlcs": [
         {
           "id": "mod-all",
-          "name": "DLC Unlocker",
+          "name": "DLC Unlocker - All (Все дополнения)",
           "description": "Скоро здесь появятся DLC.",
           "download_url": "",
           "featured": true,
-          "mirrors": [],
-          "is_new": false
+          "is_new": false,
+          "mirrors": []
         }
       ],
       "priority": 2
@@ -354,7 +354,7 @@
     "upload_am_url": "https://upload.am/d/ed9c5aba-1d08-4444-9361-1fc7b3539d79"
   },
   "latest_update": {
-    "version": "v1.8.65",
+    "version": "v1.8.68",
     "download_url": "",
     "upload_am_url": "https://upload.am/d/ba840abe-87ed-4a4b-a850-7d1bd5866af8"
   }
